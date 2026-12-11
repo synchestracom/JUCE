@@ -751,6 +751,7 @@ public:
         setTitleBarHeight (0);
        #else
         setTitleBarButtonsRequired (DocumentWindow::allButtons, false);
+        setUsingNativeTitleBar(true);
 
         Component::addAndMakeVisible (optionsButton);
         optionsButton.addListener (this);
